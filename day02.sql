@@ -1,5 +1,5 @@
 SELECT * FROM customers WHERE Country = 'Brazil';
-SELECT * FROM customers WHERE Country = 'Canada' OR 'USA';
+SELECT * FROM customers WHERE Country = 'Canada' OR Country = 'USA';
 SELECT * FROM customers WHERE Country IN ('France', 'Germany', 'Spain');
 SELECT * FROM customers WHERE Email like '%@gmail.com';
 SELECT name FROM tracks WHERE name like 'Love%';
